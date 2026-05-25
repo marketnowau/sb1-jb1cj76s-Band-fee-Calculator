@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scope all styles to the calculator root */
+#band-fee-calculator-root {
+  display: block; /* Ensure root element is visible */
+  width: 100%;
+  min-height: 100vh;
+  
+  /* Reset styles to prevent inheritance but maintain visibility */
+  font: inherit;
+  color: inherit;
+  
+  /* Container styles */
+  .band-fee-calc-container {
+    background: linear-gradient(180deg, #EFF6FF 0%, #DBEAFE 100%);
+    padding: 1rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  .band-fee-calc-main {
+    width: 100%;
+    max-width: 64rem;
+    flex-grow: 1;
+  }
+
+  /* Card styles */
+  .band-fee-calc-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+
+  .band-fee-calc-card-header {
+    background-color: #1e40af;
+    padding: 1rem;
+  }
+
+  .band-fee-calc-card-title {
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  /* Section styles */
+  .band-fee-calc-section {
+    padding: 1rem;
+  }
+
+  .band-fee-calc-section-title {
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+
+  /* Form elements */
+  .band-fee-calc-input-group {
+    margin-bottom: 1rem;
+  }
+
+  .band-fee-calc-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+  }
+
+  .band-fee-calc-input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #D1D5DB;
+    border-radius: 0.375rem;
+    outline: none;
+  }
+
+  .band-fee-calc-input:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+  }
+
+  /* Results section */
+  .band-fee-calc-results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .band-fee-calc-result-item {
+    padding: 1rem;
+    background-color: #F3F4F6;
+    border-radius: 0.375rem;
+  }
+
+  .band-fee-calc-result-label {
+    font-size: 0.875rem;
+    color: #6B7280;
+    margin-bottom: 0.25rem;
+  }
+
+  .band-fee-calc-result-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e40af;
+  }
+
+  /* Ensure section headers in blue backgrounds are white */
+  .bg-blue-800 h2,
+  .bg-blue-800 h3 {
+    color: white;
+  }
+}
